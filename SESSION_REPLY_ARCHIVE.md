@@ -19,3 +19,7 @@ At the user's request, non-retained `predictions/` directories were removed. Tra
 ## Upload note
 
 The repository upload contains source/configuration/documentation and explicit omission documentation for large local caches, datasets, checkpoints, and generated outputs. It does not claim those large binaries were uploaded.
+
+## Follow-up upload
+
+On 2026-12-25, the current source snapshot was rescanned and refreshed. Generated caches, datasets, checkpoints, raw outputs, and credential-bearing environment metadata remain excluded and are documented in `UPLOAD_OMISSIONS.md`.
